@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.11.0
+- Update dependencies
+
 ## 0.10.0
 
 - Upgrade project dependencies (clojure, cheshire, http-kit, fs, ring-codec, clj-yaml)
